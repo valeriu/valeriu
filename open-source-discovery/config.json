@@ -12,10 +12,12 @@
     "Unlicense", "0BSD", "Zlib"
   ],
   "queries": [
-    "language:php",
-    "topic:wordpress",
-    "language:javascript",
-    "topic:developer-tools",
-    "topic:automation"
+    "language:typescript topic:developer-tools",
+    "topic:nodejs topic:observability",
+    "topic:nextjs stars:100..5000",
+    "topic:aws-cdk stars:100..5000",
+    "topic:ai-agents language:typescript",
+    "topic:wordpress \"WP-CLI\" in:description",
+    "topic:profiler stars:100..5000"
   ]
 }
