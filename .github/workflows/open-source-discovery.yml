@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
       - name: Update the profile README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -33,6 +35,6 @@ jobs:
           : "${GIT_COMMIT_EMAIL:?Set the GIT_COMMIT_EMAIL repository variable}"
           git config user.name "$GIT_COMMIT_NAME"
           git config user.email "$GIT_COMMIT_EMAIL"
-          git add -- readme.md
+          git add -- readme.md open-source-discovery/history.json
           git commit -m 'Update Open Source Discovery'
           git push

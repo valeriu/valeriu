@@ -11,6 +11,8 @@ from urllib.request import Request, urlopen
 
 DIRECTORY = Path(__file__).resolve().parent
 README = DIRECTORY.parent / "readme.md"
+HISTORY = DIRECTORY / "history.json"
+HISTORY_LIMIT = 30
 START = "<!-- OPEN-SOURCE-DISCOVERY:START -->"
 END = "<!-- OPEN-SOURCE-DISCOVERY:END -->"
 REPOSITORY_NAME = re.compile(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+")
@@ -44,16 +46,26 @@ def search(query, limit, token):
     return payload["items"]
 
 
-def select_project(config, today, token):
+def select_project(config, today, token, recent_projects):
     cutoff = (today - timedelta(days=config["active_within_days"])).isoformat()
     qualifiers = f"is:public archived:false fork:false pushed:>={cutoff} stars:>={config['minimum_stars']}"
     rotation = (today - date(1970, 1, 1)).days
-    cycle, query_index = divmod(rotation, len(config["queries"]))
-    query = config["queries"][query_index]
+    queries = config["queries"]
+    cycle, query_index = divmod(rotation, len(queries))
+    for query in queries[query_index:] + queries[:query_index]:
+        candidates = eligible_projects(config, f"{query} {qualifiers}", token, recent_projects)
+        if candidates:
+            candidates.sort(key=lambda repo: repo["full_name"].lower())
+            return candidates[cycle % len(candidates)]
+    raise DiscoveryError("No eligible repositories outside the recent history")
+
+
+def eligible_projects(config, query, token, recent_projects):
     candidates = []
-    for repo in search(f"{query} {qualifiers}", config["candidates_per_query"], token):
+    for repo in search(query, config["candidates_per_query"], token):
         if (
             not REPOSITORY_NAME.fullmatch(repo["full_name"])
+            or repo["full_name"].lower() in recent_projects
             or repo["private"]
             or repo["archived"]
             or repo["fork"]
@@ -63,10 +75,7 @@ def select_project(config, today, token):
         ):
             continue
         candidates.append(repo)
-    if not candidates:
-        raise DiscoveryError(f"No eligible repositories for {query!r}")
-    candidates.sort(key=lambda repo: repo["full_name"].lower())
-    return candidates[cycle % len(candidates)]
+    return candidates
 
 
 def describe(project):
@@ -88,10 +97,20 @@ def main():
     if original.count(start) != 1 or original.count(end) != 1 or original.index(start) >= original.index(end):
         raise SystemExit("Expected one ordered Open Source Discovery marker pair in readme.md.")
     before, _, remainder = original.partition(start)
-    _, _, after = remainder.partition(end)
+    current, _, after = remainder.partition(end)
+    today = datetime.now(timezone.utc).date()
+    if HISTORY.exists():
+        history = json.loads(HISTORY.read_text(encoding="utf-8"))
+        if history["date"] == today.isoformat():
+            print("Open Source Discovery is already current.")
+            return
+        recent = history["projects"]
+    else:
+        match = re.search(rb"^\s*- \[([A-Za-z0-9-]+/[A-Za-z0-9_.-]+)\]", current, re.MULTILINE)
+        recent = [match[1].decode("ascii")] if match else []
 
     try:
-        project = select_project(config, datetime.now(timezone.utc).date(), os.getenv("GITHUB_TOKEN"))
+        project = select_project(config, today, os.getenv("GITHUB_TOKEN"), {name.lower() for name in recent})
         line = describe(project)
     except (DiscoveryError, URLError, TimeoutError, ValueError, KeyError, TypeError, AttributeError) as error:
         print(f"Open Source Discovery skipped: {error}", file=sys.stderr)
@@ -99,12 +118,10 @@ def main():
 
     newline = b"\r\n" if remainder.startswith(b"\r\n") else b"\n"
     block = newline.join(line.encode("utf-8") for line in ["", "", line, "", ""])
-    updated = before + start + block + end + after
-    if updated != original:
-        README.write_bytes(updated)
-        print("Updated the Open Source Discovery section.")
-    else:
-        print("Open Source Discovery is already current.")
+    history = {"date": today.isoformat(), "projects": (recent + [project["full_name"]])[-HISTORY_LIMIT:]}
+    README.write_bytes(before + start + block + end + after)
+    HISTORY.write_text(json.dumps(history, indent=2) + "\n", encoding="utf-8")
+    print("Updated the Open Source Discovery section.")
 
 
 if __name__ == "__main__":
