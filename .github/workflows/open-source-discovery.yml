@@ -36,5 +36,5 @@ jobs:
           git config user.name "$GIT_COMMIT_NAME"
           git config user.email "$GIT_COMMIT_EMAIL"
           git add -- readme.md open-source-discovery/history.json
-          git commit -m 'Update Open Source Discovery'
+          git commit -m '📝 DOCS: Refresh the open-source recommendation'
           git push
