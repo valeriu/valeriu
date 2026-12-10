@@ -35,6 +35,7 @@ jobs:
           : "${GIT_COMMIT_EMAIL:?Set the GIT_COMMIT_EMAIL repository variable}"
           git config user.name "$GIT_COMMIT_NAME"
           git config user.email "$GIT_COMMIT_EMAIL"
+          project=$(python3 -c 'import json, sys; print(json.load(sys.stdin)["projects"][-1])' < open-source-discovery/history.json)
           git add -- readme.md open-source-discovery/history.json
-          git commit -m '📝 DOCS: Refresh the open-source recommendation'
+          git commit -m "🤖 CI: Select $project as the daily recommendation"
           git push
