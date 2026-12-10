@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [mozilla/pdf.js](https://github.com/mozilla/pdf.js) — PDF Reader in JavaScript (54,265 stars)
+- [mozilla/pdf.js](https://github.com/mozilla/pdf.js) — PDF Reader in JavaScript (54,266 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
