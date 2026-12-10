@@ -37,3 +37,11 @@ I'm passionate about software architecture, performance, automation, and artific
 I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium=referral&utm_campaign=personal_profile)**, where I help organizations build, modernize, and scale their digital platforms.
 
 📍 Based in Canada.
+
+### Open Source Discovery
+
+<!-- OPEN-SOURCE-DISCOVERY:START -->
+
+- [mozilla/pdf.js](https://github.com/mozilla/pdf.js) — PDF Reader in JavaScript (54,265 stars)
+
+<!-- OPEN-SOURCE-DISCOVERY:END -->

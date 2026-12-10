@@ -1,0 +1,38 @@
+name: Open Source Discovery
+
+on:
+  schedule:
+    - cron: '23 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: open-source-discovery
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Update the profile README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 open-source-discovery/update.py
+      - name: Publish README changes
+        env:
+          GIT_COMMIT_NAME: ${{ vars.GIT_COMMIT_NAME }}
+          GIT_COMMIT_EMAIL: ${{ vars.GIT_COMMIT_EMAIL }}
+        run: |
+          if git diff --quiet -- readme.md; then
+            exit 0
+          fi
+          : "${GIT_COMMIT_NAME:?Set the GIT_COMMIT_NAME repository variable}"
+          : "${GIT_COMMIT_EMAIL:?Set the GIT_COMMIT_EMAIL repository variable}"
+          git config user.name "$GIT_COMMIT_NAME"
+          git config user.email "$GIT_COMMIT_EMAIL"
+          git add -- readme.md
+          git commit -m 'Update Open Source Discovery'
+          git push
