@@ -1,7 +1,8 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "projects": [
     "mozilla/pdf.js",
-    "juliangarnier/anime"
+    "juliangarnier/anime",
+    "apache/skywalking-nodejs"
   ]
 }

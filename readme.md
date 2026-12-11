@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [juliangarnier/anime](https://github.com/juliangarnier/anime) — JavaScript animation engine (75,622 stars)
+- [apache/skywalking-nodejs](https://github.com/apache/skywalking-nodejs) — The NodeJS agent for Apache SkyWalking (180 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
