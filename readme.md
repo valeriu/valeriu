@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [apache/skywalking-nodejs](https://github.com/apache/skywalking-nodejs) — The NodeJS agent for Apache SkyWalking (180 stars)
+- [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) — Trigger.dev – build and deploy durable AI agents and workflows (16,947 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
