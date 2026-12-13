@@ -1,9 +1,10 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "projects": [
     "mozilla/pdf.js",
     "juliangarnier/anime",
     "apache/skywalking-nodejs",
-    "triggerdotdev/trigger.dev"
+    "triggerdotdev/trigger.dev",
+    "anandapurva55/agentic-claims-adjudication-aws"
   ]
 }

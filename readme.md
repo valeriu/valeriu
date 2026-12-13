@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev) — Trigger.dev – build and deploy durable AI agents and workflows (16,947 stars)
+- [anandapurva55/agentic-claims-adjudication-aws](https://github.com/anandapurva55/agentic-claims-adjudication-aws) — Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. Reac… (285 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
