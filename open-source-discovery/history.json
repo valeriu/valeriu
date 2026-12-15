@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "projects": [
     "mozilla/pdf.js",
     "juliangarnier/anime",
     "apache/skywalking-nodejs",
     "triggerdotdev/trigger.dev",
     "anandapurva55/agentic-claims-adjudication-aws",
-    "CopilotKit/OpenBot"
+    "CopilotKit/OpenBot",
+    "rhubarbgroup/redis-cache"
   ]
 }
