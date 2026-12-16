@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [rhubarbgroup/redis-cache](https://github.com/rhubarbgroup/redis-cache) — A persistent object cache backend for WordPress powered by Redis. Supports Predis, PhpRedis, Relay, replication, sentinels, clustering and WP-CLI. (546 stars)
+- [firefox-devtools/profiler](https://github.com/firefox-devtools/profiler) — Firefox Profiler — Web app for Firefox performance analysis (1,555 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
