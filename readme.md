@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [firefox-devtools/profiler](https://github.com/firefox-devtools/profiler) — Firefox Profiler — Web app for Firefox performance analysis (1,555 stars)
+- [matt1398/claude-devtools](https://github.com/matt1398/claude-devtools) — The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in a visual UI. Free, open source. (4,079 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->

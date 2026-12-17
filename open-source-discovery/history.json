@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "projects": [
     "mozilla/pdf.js",
     "juliangarnier/anime",
@@ -8,6 +8,7 @@
     "anandapurva55/agentic-claims-adjudication-aws",
     "CopilotKit/OpenBot",
     "rhubarbgroup/redis-cache",
-    "firefox-devtools/profiler"
+    "firefox-devtools/profiler",
+    "matt1398/claude-devtools"
   ]
 }
