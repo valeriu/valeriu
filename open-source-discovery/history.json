@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "projects": [
     "mozilla/pdf.js",
     "juliangarnier/anime",
@@ -9,6 +9,7 @@
     "CopilotKit/OpenBot",
     "rhubarbgroup/redis-cache",
     "firefox-devtools/profiler",
-    "matt1398/claude-devtools"
+    "matt1398/claude-devtools",
+    "pragmaticivan/nestjs-otel"
   ]
 }

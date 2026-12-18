@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [matt1398/claude-devtools](https://github.com/matt1398/claude-devtools) — The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in a visual UI. Free, open source. (4,079 stars)
+- [pragmaticivan/nestjs-otel](https://github.com/pragmaticivan/nestjs-otel) — OpenTelemetry \(Tracing + Metrics\) module for Nest framework \(node.js\) 🔭 (802 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
