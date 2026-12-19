@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [pragmaticivan/nestjs-otel](https://github.com/pragmaticivan/nestjs-otel) — OpenTelemetry \(Tracing + Metrics\) module for Nest framework \(node.js\) 🔭 (802 stars)
+- [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) — 📨 The ultimate agentic social media scheduling tool 🤖 (44,150 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
