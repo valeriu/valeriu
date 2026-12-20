@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "projects": [
     "mozilla/pdf.js",
     "juliangarnier/anime",
@@ -11,6 +11,7 @@
     "firefox-devtools/profiler",
     "matt1398/claude-devtools",
     "pragmaticivan/nestjs-otel",
-    "gitroomhq/postiz-app"
+    "gitroomhq/postiz-app",
+    "projen/projen"
   ]
 }

@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) — 📨 The ultimate agentic social media scheduling tool 🤖 (44,150 stars)
+- [projen/projen](https://github.com/projen/projen) — Rapidly build modern applications with advanced configuration management (2,962 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
