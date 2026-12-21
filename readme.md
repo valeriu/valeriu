@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [projen/projen](https://github.com/projen/projen) — Rapidly build modern applications with advanced configuration management (2,962 stars)
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Open-source Grok Bot alternative with a virtual machine that bots can use (33,017 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
