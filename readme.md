@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Open-source Grok Bot alternative with a virtual machine that bots can use (33,017 stars)
+- [typisttech/image-optimize-command](https://github.com/typisttech/image-optimize-command) — Easily optimize images using WP CLI (174 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
