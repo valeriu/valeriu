@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [typisttech/image-optimize-command](https://github.com/typisttech/image-optimize-command) — Easily optimize images using WP CLI (174 stars)
+- [LinShunKang/MyPerf4J](https://github.com/LinShunKang/MyPerf4J) — High performance Java APM. Powered by ASM. Try it. Test it. If you feel its better, use it. (3,565 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
