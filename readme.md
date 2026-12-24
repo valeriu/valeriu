@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [LinShunKang/MyPerf4J](https://github.com/LinShunKang/MyPerf4J) — High performance Java APM. Powered by ASM. Try it. Test it. If you feel its better, use it. (3,565 stars)
+- [dzhng/jevgrep](https://github.com/dzhng/jevgrep) — Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context. (3,394 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
