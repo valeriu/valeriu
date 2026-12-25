@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [dzhng/jevgrep](https://github.com/dzhng/jevgrep) — Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files and source context. (3,394 stars)
+- [prod-forge/backend](https://github.com/prod-forge/backend) — Prod Forge is an open-source reference that shows how to build and operate a production-ready system: AI-assisted development, quality gates, CI/CD, infrastruc… (486 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->

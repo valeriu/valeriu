@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "projects": [
     "mozilla/pdf.js",
     "juliangarnier/anime",
@@ -16,6 +16,7 @@
     "milind-soni/OpenMausBot",
     "typisttech/image-optimize-command",
     "LinShunKang/MyPerf4J",
-    "dzhng/jevgrep"
+    "dzhng/jevgrep",
+    "prod-forge/backend"
   ]
 }
