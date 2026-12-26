@@ -42,6 +42,6 @@ I'm the founder of **[vt9 Inc.](https://vt9.agency/?utm_source=github&utm_medium
 
 <!-- OPEN-SOURCE-DISCOVERY:START -->
 
-- [prod-forge/backend](https://github.com/prod-forge/backend) — Prod Forge is an open-source reference that shows how to build and operate a production-ready system: AI-assisted development, quality gates, CI/CD, infrastruc… (486 stars)
+- [InsForge/InsForge](https://github.com/InsForge/InsForge) — The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting, and AI gateway to… (13,409 stars)
 
 <!-- OPEN-SOURCE-DISCOVERY:END -->
